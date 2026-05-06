@@ -1,0 +1,40 @@
+* {
+  box-sizing: border-box;
+}
+
+.App {
+  background-color: #0a0a0a;
+  color: #e2e8f0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.section {
+  padding: 5rem 2rem;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #f8fafc;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #7c3aed;
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+}
+
+.footer {
+  text-align: center;
+  padding: 2rem;
+  color: #475569;
+  font-size: 0.9rem;
+  border-top: 1px solid #1e1b4b;
+}
